@@ -1,0 +1,17 @@
+{
+  "name": "Atlas Muscular — Explorador de ejercicios",
+  "short_name": "Atlas Muscular",
+  "description": "Explora 1.324 ejercicios de gimnasio filtrando por grupo muscular, equipo y músculo objetivo.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ECEEE9",
+  "theme_color": "#ECEEE9",
+  "lang": "es",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
