@@ -25,8 +25,6 @@ python3 -m http.server 8000
 
 y abre <http://localhost:8000>.
 
-También puedes publicarlo con **GitHub Pages**: *Settings → Pages → Deploy from a branch →* rama `main`, carpeta `/ (root)`. Las rutas son relativas, así que funciona en una subcarpeta (`usuario.github.io/atlas-muscular`).
-
 ## Estructura
 
 ```
